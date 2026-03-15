@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Day13WindowForm/Day13WindowForm.csproj" />
+  <Project Path="TextEditor/TextEditor.csproj" />
+</Solution>
